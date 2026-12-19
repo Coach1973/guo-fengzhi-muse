@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<!-- 判定：A 個人品牌（郭峯志本人、峯億車業，無報名場次） -->
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>郭峯志｜峯億車業 FENGYI AUTO・嚴選中古車與高價收購</title>
+<meta name="description" content="郭峯志，台南峯億車業。嚴選中古車、高價收購、汽車貸款、保修保養，在庫以 BMW、Mercedes-Benz 歐系豪華車為主。台南市南區永成路三段 440 號，0909-307-683。">
+<style>
+:root{
+  --ink:#1c1a17; --paper:#faf6ef; --paper2:#f3ecdd;
+  --char:#171a1f; --char2:#22262e;
+  --gold:#e8a33d; --gold2:#c9822a; --red:#d63a2f;
+  --muted:#6b6257; --line:#e3d9c6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  background:var(--paper);color:var(--ink);font-size:22px;line-height:1.75;
+  word-break:keep-all;line-break:strict;overflow-wrap:break-word;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.nw{white-space:nowrap}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section{padding:96px 0;scroll-margin-top:96px}
+.kicker{font-size:20px;font-weight:900;letter-spacing:.35em;color:var(--gold2);text-transform:uppercase}
+h2{font-size:clamp(34px,4.6vw,52px);line-height:1.3;font-weight:900;margin:10px 0 18px}
+.lead{font-size:22px;color:#3d382f;max-width:860px}
+
+/* 頂欄 */
+.topbar{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(23,26,31,.92);backdrop-filter:blur(8px);color:#fff}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;font-size:24px;min-width:0}
+.logo .mark{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--red));display:grid;place-items:center;font-size:24px;color:#fff;flex:none}
+.logo small{display:block;font-size:20px;font-weight:700;color:var(--gold);letter-spacing:.18em}
+.topbar nav{display:flex;gap:26px;font-size:20px;font-weight:700}
+.topbar nav a{text-decoration:none;color:#e8e2d4}
+.topbar nav a:hover{color:var(--gold)}
+@media(max-width:900px){.topbar nav{display:none}.logo{font-size:22px}.logo small{display:none}.logo .mark{width:38px;height:38px;font-size:21px}.topbar .wrap{padding-top:10px;padding-bottom:10px}}
+
+/* 開場 */
+.hero{background:radial-gradient(1100px 560px at 85% -10%,#3a2c17 0%,var(--char) 55%);color:#fff;padding:150px 0 0;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero .grid>*{min-width:0}
+.hero .shop{font-size:22px;font-weight:900;letter-spacing:.3em;color:var(--gold)}
+.hero h1{font-size:clamp(58px,8vw,96px);line-height:1.12;font-weight:900;margin:14px 0 8px}
+.hero .role{font-size:clamp(24px,3vw,32px);font-weight:800;color:#f3ecdd}
+.hero .slogan{margin-top:18px;font-size:22px;letter-spacing:.22em;color:#cbbfa5;font-weight:700}
+.hero .addr{margin-top:10px;font-size:22px;color:#e8e2d4}
+.cta-row{display:flex;flex-wrap:wrap;gap:16px;margin-top:34px}
+.cta-row>*{min-width:0}
+.btn{display:inline-block;text-decoration:none;font-weight:900;font-size:22px;padding:16px 32px;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#241a08;box-shadow:0 10px 28px rgba(232,163,61,.35);animation:breathe 2.6s ease-in-out infinite}
+.btn-ghost{border:2px solid #8a7f68;color:#fff}
+@keyframes breathe{0%,100%{box-shadow:0 10px 28px rgba(232,163,61,.35)}50%{box-shadow:0 10px 40px rgba(232,163,61,.65)}}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-radius:28px;border:3px solid rgba(232,163,61,.55);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.hero-photo .tag{position:absolute;left:18px;bottom:18px;background:rgba(23,26,31,.88);color:#fff;font-size:20px;font-weight:800;padding:10px 20px;border-radius:999px;border:1px solid rgba(232,163,61,.6)}
+.marquee{margin-top:64px;background:var(--gold);color:#241a08;overflow:hidden;padding:14px 0}
+.marquee .track{display:flex;gap:56px;white-space:nowrap;font-weight:900;font-size:22px;animation:slide 26s linear infinite;width:max-content}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(max-width:900px){.hero .grid{grid-template-columns:1fr}.hero-photo{max-width:520px}}
+
+/* 重點數字 */
+.numbers{background:var(--paper2);padding:72px 0}
+.num-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.num-grid>*{min-width:0}
+.num-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px 22px;text-align:center;box-shadow:0 8px 24px rgba(60,45,20,.06)}
+.num-card .n{font-size:64px;font-weight:900;line-height:1.1;color:var(--gold2)}
+.num-card .n small{font-size:26px;font-weight:900}
+.num-card .t{font-size:20px;font-weight:800;color:#3d382f;margin-top:6px}
+@media(max-width:900px){.num-grid{grid-template-columns:1fr}}
+
+/* 認識峯志 */
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.about .grid>*{min-width:0}
+.about img{border-radius:26px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 24px 48px rgba(60,45,20,.18)}
+.quote{margin-top:26px;background:#fff;border-left:8px solid var(--gold);border-radius:0 18px 18px 0;padding:22px 26px;font-size:24px;font-weight:800;box-shadow:0 8px 24px rgba(60,45,20,.07)}
+.quote small{display:block;font-size:20px;font-weight:700;color:var(--muted);margin-top:8px}
+@media(max-width:900px){.about .grid{grid-template-columns:1fr}}
+
+/* 專長服務 */
+.services{background:var(--char);color:#fff}
+.services .lead{color:#ddd4c0}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;align-items:start}
+.svc-grid>*{min-width:0}
+.svc{background:#fff;color:var(--ink);border-radius:22px;padding:32px 26px;transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(0,0,0,.35)}
+.svc .icon{width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,var(--gold),var(--red));display:grid;place-items:center;margin-bottom:18px}
+.svc .icon svg{width:34px;height:34px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:28px;font-weight:900;color:var(--ink);margin-bottom:10px}
+.svc p{font-size:21px;color:#3d382f;line-height:1.7}
+.svc-strip{margin-top:26px;background:var(--char2);border:1px solid #3a3f49;border-radius:22px;padding:28px 32px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.svc-strip>*{min-width:0}
+.svc-strip p{font-size:23px;font-weight:800;color:#fff}
+.svc-strip p span{color:var(--gold)}
+.svc-imgs{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px;align-items:start}
+.svc-imgs>*{min-width:0}
+.svc-imgs img{border-radius:22px;aspect-ratio:16/9;object-fit:cover;width:100%}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr}.svc-imgs{grid-template-columns:1fr}}
+
+/* 精選車源 */
+.car-feature{display:grid;grid-template-columns:1.05fr .95fr;gap:0;margin-top:44px;background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 24px 52px rgba(60,45,20,.12)}
+.car-feature>*{min-width:0}
+.car-feature .photo{position:relative;min-height:340px}
+.car-feature .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.car-feature .badge{position:absolute;top:20px;left:20px;background:var(--red);color:#fff;font-size:20px;font-weight:900;padding:8px 20px;border-radius:999px}
+.car-feature .body{padding:40px 40px 36px}
+.car-feature h3{font-size:36px;font-weight:900;line-height:1.3}
+.car-feature .price{font-size:52px;font-weight:900;color:var(--red);line-height:1.2;margin:12px 0 4px}
+.car-feature .price small{font-size:24px}
+.car-feature .meta{font-size:21px;color:#3d382f}
+.spec-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.spec-chips>*{min-width:0}
+.spec-chips span{background:var(--paper2);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:20px;font-weight:700}
+.car-feature .his{margin-top:22px;font-size:22px;font-weight:800;color:var(--gold2)}
+.stock{margin-top:48px}
+.stock h3{font-size:30px;font-weight:900;margin-bottom:8px}
+.stock p{font-size:22px;color:#3d382f}
+.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}
+.model-grid>*{min-width:0}
+.model{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 28px;transition:transform .25s,border-color .25s}
+.model:hover{transform:translateY(-6px);border-color:var(--gold)}
+.model .brand{font-size:20px;font-weight:900;letter-spacing:.22em;color:var(--gold2)}
+.model .name{font-size:27px;font-weight:900;margin-top:4px}
+.model .note{font-size:20px;color:var(--muted);margin-top:4px}
+.cars .fine{margin-top:30px;font-size:20px;color:var(--muted)}
+.listing-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.listing-strip>*{min-width:0}
+.listing-strip figure{margin:0}
+.listing-strip img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.listing-strip figcaption{font-size:20px;font-weight:800;color:#3d382f;margin-top:10px;text-align:center}
+@media(max-width:900px){.listing-strip{grid-template-columns:1fr}}
+@media(max-width:900px){.car-feature{grid-template-columns:1fr}.model-grid{grid-template-columns:1fr}}
+
+/* BNI 與信任 */
+.trust{background:linear-gradient(160deg,#241c10,var(--char) 60%);color:#fff}
+.trust .lead{color:#ddd4c0}
+.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px;align-items:start}
+.trust-grid>*{min-width:0}
+.trust-card{background:#fff;color:var(--ink);border-radius:24px;padding:36px 34px}
+.trust-card h3{font-size:29px;font-weight:900;color:var(--ink);margin-bottom:14px}
+.trust-card p{font-size:22px;color:#3d382f}
+.trust-card .big{font-size:56px;font-weight:900;color:var(--gold2);line-height:1.15}
+.trust-card .big small{font-size:24px}
+.creed{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.creed>*{min-width:0}
+.creed span{background:var(--paper2);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 20px;font-size:20px;font-weight:900}
+@media(max-width:900px){.trust-grid{grid-template-columns:1fr}}
+
+/* 聯絡 */
+.contact-card{margin-top:44px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:44px;box-shadow:0 24px 52px rgba(60,45,20,.10);display:grid;grid-template-columns:1.1fr .9fr;gap:44px}
+.contact-card>*{min-width:0}
+.contact-card h3{font-size:32px;font-weight:900;margin-bottom:16px}
+.info-list{list-style:none}
+.info-list li{font-size:22px;padding:12px 0;border-bottom:1px dashed var(--line);color:#3d382f}
+.info-list li b{color:var(--ink)}
+.info-list a{font-weight:900;color:var(--gold2);text-decoration:none}
+.link-btns{display:flex;flex-direction:column;gap:16px;justify-content:center}
+.link-btns>*{min-width:0}
+.link-btn{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:23px;padding:18px 24px;border-radius:18px;transition:transform .2s}
+.link-btn:hover{transform:translateY(-3px)}
+.link-btn.call{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#241a08}
+.link-btn.fb{background:#1877f2;color:#fff}
+.link-btn.th{background:var(--char);color:#fff}
+.link-btn.map{background:var(--paper2);color:var(--ink);border:2px solid var(--line)}
+@media(max-width:900px){.contact-card{grid-template-columns:1fr;padding:32px 26px}}
+
+footer{background:var(--char);color:#e8e2d4;text-align:center;padding:52px 24px;font-size:20px;line-height:2}
+footer a{color:var(--gold);text-decoration:none;font-weight:800}
+footer a:hover{text-decoration:underline}
+
+/* 段落導覽圓點 */
+.dots{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:55;display:flex;flex-direction:column;gap:14px}
+.dots a{width:16px;height:16px;border-radius:50%;background:rgba(120,105,80,.45);border:2px solid rgba(255,255,255,.7);transition:background .2s,transform .2s}
+.dots a:hover,.dots a.active{background:var(--gold);transform:scale(1.3)}
+@media(max-width:900px){.dots{display:none}}
+
+#top{position:fixed;right:22px;bottom:26px;z-index:60;background:var(--gold);color:#241a08;border:none;border-radius:999px;padding:14px 24px;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3);opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .3s,transform .3s;font-family:inherit}
+#top.show{opacity:1;pointer-events:auto;transform:none}
+
+.rise{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+.rise.show{opacity:1;transform:none}
+@media(max-width:560px){body{word-break:normal}section{padding:72px 0}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rise{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" id="brandTop" href="#top-sec" aria-label="峯億車業首頁">
+      <span class="mark">峯</span>
+      <span>峯億車業<small>FENGYI AUTO</small></span>
+    </a>
+    <nav>
+      <a href="#about">認識峯志</a>
+      <a href="#services">專長服務</a>
+      <a href="#cars">精選車源</a>
+      <a href="#trust">BNI 與信任</a>
+      <a href="#contact">聯絡峯志</a>
+    </nav>
+  </div>
+</header>
+
+<!-- 開場主視覺 -->
+<section class="hero" id="top-sec">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <p class="shop">峯億車業 FENGYI AUTO</p>
+        <h1>郭峯志</h1>
+        <p class="role">嚴選中古車・高價收購</p>
+        <p class="slogan">DRIVE A BETTER TOMORROW</p>
+        <p class="addr">台南市南區永成路三段 <span class="nw">440 號</span>，在庫以 <span class="nw">BMW</span>、<span class="nw">Mercedes-Benz</span> 歐系豪華車為主。想賣車、想找車，先打給峯志聊聊。</p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="tel:+886909307683">打電話估車 <span class="nw">0909-307-683</span></a>
+          <a class="btn btn-ghost" href="#cars">看精選車源</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="images/hero.webp" alt="郭峯志本人照片">
+        <span class="tag">峯億車業・郭峯志</span>
+      </div>
+    </div>
+  </div>
+  <div class="marquee" data-no-nw aria-hidden="true">
+    <div class="track">
+      <span>嚴選中古車</span><span>高價收購</span><span>汽車貸款</span><span>保修保養</span><span>代尋車</span><span>BMW</span><span>Mercedes-Benz</span><span>台南南區永成路三段 440 號</span>
+      <span>嚴選中古車</span><span>高價收購</span><span>汽車貸款</span><span>保修保養</span><span>代尋車</span><span>BMW</span><span>Mercedes-Benz</span><span>台南南區永成路三段 440 號</span>
+    </div>
+  </div>
+</section>
+
+<!-- 重點數字 -->
+<section class="numbers" id="numbers">
+  <div class="wrap">
+    <div class="num-grid">
+      <div class="num-card rise"><div class="n"><span data-count="35">35</span><small> 分</small></div><div class="t">大樹教練信任遊戲信任分</div></div>
+      <div class="num-card rise"><div class="n"><span data-count="3">3</span><small> 個</small></div><div class="t">信任遊戲稱號</div></div>
+      <div class="num-card rise"><div class="n"><span data-count="263">263</span><small> 次</small></div><div class="t">BNI 例會主題簡報</div></div>
+      <div class="num-card rise"><div class="n"><span data-count="7">7</span><small> 台</small></div><div class="t">一次展示的雙 B 在庫車</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 認識峯志 -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="grid">
+      <div class="rise">
+        <p class="kicker">About</p>
+        <h2>認識峯志</h2>
+        <p class="lead">郭峯志在台南南區經營峯億車業，專做嚴選中古車與高價收購。他的在庫車以 <span class="nw">BMW</span>、<span class="nw">Mercedes-Benz</span> 雙 B 歐系豪華車為主，從房車、雙門跑車到休旅都有；手邊沒有的車，也替客戶代尋。</p>
+        <p class="lead" style="margin-top:16px">他做生意的方式很直接：車況攤開來講、價格寫在明處，名片上只有一句話——<span class="nw">DRIVE A BETTER TOMORROW</span>，開向更好的明天。</p>
+        <div class="quote">「來買車，車子漂亮，價格不貴。」<small>——郭峯志在庫車展示貼文原話</small></div>
+        <div class="quote">「超級缺車，歡迎 A 我。」<small>——想賣車的人，他隨時在收</small></div>
+      </div>
+      <div class="rise">
+        <img src="images/scene-showroom.webp" alt="黃昏暖光下的中古車展場，一排歐日系車">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 專長服務 -->
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="kicker">Services</p>
+    <h2>專長服務</h2>
+    <p class="lead">峯億車業名片上寫的四件事，就是峯志每天在做的事：嚴選中古車、高價收購、汽車貸款、保修保養。</p>
+    <div class="svc-grid">
+      <div class="svc rise">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M5 16l1.5-5A2 2 0 0 1 8.4 9.5h7.2a2 2 0 0 1 1.9 1.5L19 16"/><path d="M3 16h18v3h-2.5"/><circle cx="7.5" cy="18.5" r="1.8"/><circle cx="16.5" cy="18.5" r="1.8"/><path d="M9.3 18.5h5.4"/></svg></div>
+        <h3>嚴選中古車</h3>
+        <p>在庫以雙 B 歐系豪華車為主，房車、雙門、休旅都有。車子漂亮、價格不貴，是他的選車標準。</p>
+      </div>
+      <div class="svc rise">
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15.5 9.2c-.7-1-2-1.5-3.5-1.5-2 0-3.5 1-3.5 2.4 0 3.4 7 1.7 7 4.4 0 1.4-1.6 2.4-3.5 2.4-1.6 0-3-.6-3.7-1.7"/></svg></div>
+        <h3>高價收購</h3>
+        <p>想賣車先問他。現金收購、公開徵車，他說自己「超級缺車」，好車來者不拒。</p>
+      </div>
+      <div class="svc rise">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15.5h4"/></svg></div>
+        <h3>汽車貸款</h3>
+        <p>買車貸款他一起辦，不用自己跑銀行，也不用分兩邊談。條件先講明，進度隨時問，一通電話講清楚。</p>
+      </div>
+      <div class="svc rise">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 1 5.3-3.8l-2.6 2.6 1.4 2.8 3-.6a4 4 0 0 1-5.2 3.9L8 19.7a2.1 2.1 0 0 1-3-3l8.3-8.3a4 4 0 0 1 1.2-1.9z"/></svg></div>
+        <h3>保修保養</h3>
+        <p>交車不是結束。保修保養有窗口，車子後續的大小事，找得到人<span class="nw">處理</span>。</p>
+      </div>
+    </div>
+    <div class="svc-strip rise">
+      <p>想要的車不在庫裡？<span>代尋車</span>也是他的日常——<span class="nw">BMW 428</span>、<span class="nw">Toyota Altis</span> 都公開替客戶找過。</p>
+      <a class="btn btn-gold" href="tel:+886909307683">打給峯志找車</a>
+    </div>
+    <div class="svc-imgs">
+      <figure class="rise"><img src="images/scene-inspect.webp" alt="技師檢查引擎室與車況檢查表"></figure>
+      <figure class="rise"><img src="images/scene-key.webp" alt="交車時遞交車鑰匙特寫"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 精選車源 -->
+<section class="cars" id="cars">
+  <div class="wrap">
+    <p class="kicker">Cars</p>
+    <h2>精選車源</h2>
+    <p class="lead">峯志公開刊登的車，價格與里程都寫在明處。下面這台 <span class="nw">C43 AMG</span>，是他親自刊登的代表車。</p>
+
+    <article class="car-feature rise">
+      <div class="photo">
+        <img src="images/car-c43.webp" alt="2019 年 Mercedes-Benz C43 AMG 白色房車">
+        <span class="badge">本人刊登</span>
+      </div>
+      <div class="body">
+        <h3><span class="nw">2019 年</span> <span class="nw">Mercedes-Benz</span> <span class="nw">C43 AMG</span></h3>
+        <div class="price">119.8<small> 萬元</small></div>
+        <p class="meta">白色房車・里程 <span class="nw">144,766 公里</span></p>
+        <div class="spec-chips">
+          <span>Burmester 音響</span>
+          <span>Apple CarPlay</span>
+          <span>AMG 碳纖維方向盤</span>
+          <span>紅色皮椅</span>
+          <span>氣氛燈</span>
+          <span>停車輔助</span>
+        </div>
+        <p class="his">「衝擊一下市場，超級新價格。」——峯志刊登原話</p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="tel:+886909307683">來電問這台車</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="stock">
+      <h3>在庫雙 B，一次看齊</h3>
+      <p>峯志一次展示過的在庫車，<span class="nw">BMW</span> 與 <span class="nw">Mercedes-Benz</span> 共 <span class="nw">7 台</span>，車況與價格歡迎來電詢問。</p>
+      <div class="model-grid">
+        <div class="model rise"><div class="brand">BMW</div><div class="name"><span class="nw">428 Gran Coupe</span></div><div class="note">白色・四門轎跑</div></div>
+        <div class="model rise"><div class="brand">BMW</div><div class="name"><span class="nw">530i Sport Line</span></div><div class="note">黑色・豪華房車</div></div>
+        <div class="model rise"><div class="brand">BMW</div><div class="name"><span class="nw">X4 xDrive30i</span></div><div class="note">銀白色・M Sport 休旅</div></div>
+        <div class="model rise"><div class="brand">MERCEDES-BENZ</div><div class="name"><span class="nw">GLC250 Coupe</span></div><div class="note">白色・斜背休旅</div></div>
+        <div class="model rise"><div class="brand">MERCEDES-BENZ</div><div class="name"><span class="nw">C300 Coupe</span></div><div class="note">白色・雙門跑車</div></div>
+        <div class="model rise"><div class="brand">MERCEDES-BENZ</div><div class="name"><span class="nw">E-Class</span></div><div class="note">黑色・豪華房車</div></div>
+      </div>
+      <p class="fine">車源流動快，實際在庫車款、車況、里程與價格以現場看車與合約為準；上方 C43 為車輛示意圖。想要的車不在上面，打給峯志代尋。</p>
+      <div class="listing-strip">
+        <figure class="rise"><img src="images/listing-bmw.webp" alt="峯志刊登的黑色 BMW 房車"><figcaption>峯志刊登車照・BMW</figcaption></figure>
+        <figure class="rise"><img src="images/listing-audi.webp" alt="峯志刊登的白色 Audi A3"><figcaption>峯志刊登車照・Audi A3</figcaption></figure>
+        <figure class="rise"><img src="images/listing-altis.webp" alt="峯志刊登的白色 Toyota Altis"><figcaption>峯志刊登車照・Toyota Altis</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BNI 與信任 -->
+<section class="trust" id="trust">
+  <div class="wrap">
+    <p class="kicker">Trust</p>
+    <h2>BNI 與信任</h2>
+    <p class="lead">賣車賣的是信任。峯志在商會裡公開站上台，也在信任遊戲裡留下紀錄。</p>
+    <div class="trust-grid">
+      <div class="trust-card rise">
+        <h3>BNI 真鑽鈦金分會</h3>
+        <p>大台南南區真鑽鈦金分會二手汽車代表，<span class="nw">2025 年 3 月 4 日</span>第 <span class="nw">263 次</span>例會在桂田酒店做主題簡報，題目就叫「想買二手車又覺得水很深，讓我教您如何自我把關！」把買二手車的眉角，攤開給上百位企業主聽。</p>
+        <div class="creed"><span>高標準</span><span>重承諾</span><span>有紀律</span><span>要榮譽</span></div>
+        <p style="margin-top:16px">這是分會的理念，也是他做車的標準。</p>
+      </div>
+      <div class="trust-card rise">
+        <h3>大樹教練信任遊戲</h3>
+        <div class="big">35<small> 分・3 個稱號</small></div>
+        <p style="margin-top:12px">在信任遊戲裡拿到信任分 <span class="nw">35 分</span>、<span class="nw">3 個</span>稱號，達到「被看見第 <span class="nw">3 級</span>」。被看見、被信任，是他做生意的底氣。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 聯絡與連結 -->
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2>聯絡峯志</h2>
+    <p class="lead">賣車估價、找車、看在庫車，一通電話或一則訊息就開始。</p>
+    <div class="contact-card rise">
+      <div>
+        <h3>峯億車業 FENGYI AUTO</h3>
+        <ul class="info-list">
+          <li><b>聯絡人</b>　郭峯志</li>
+          <li><b>地址</b>　台南市南區永成路三段 <span class="nw">440 號</span></li>
+          <li><b>手機</b>　<a href="tel:+886909307683"><span class="nw">0909-307-683</span></a></li>
+          <li><b>市話</b>　<a href="tel:+88662632727"><span class="nw">06-2632727</span></a></li>
+          <li><b>營業時間</b>　週一至週六 <span class="nw">09:00–19:30</span></li>
+        </ul>
+      </div>
+      <div class="link-btns">
+        <a class="link-btn call" href="tel:+886909307683">打電話給峯志</a>
+        <a class="link-btn fb" href="https://www.facebook.com/zhi.f.ji.37/" target="_blank" rel="noopener">Facebook 看最新車源</a>
+        <a class="link-btn th" href="https://www.threads.com/@___damnnn" target="_blank" rel="noopener">Threads @___damnnn</a>
+        <a class="link-btn map" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B3%AF%E5%84%84%E8%BB%8A%E6%A5%AD+%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8D%97%E5%8D%80%E6%B0%B8%E6%88%90%E8%B7%AF%E4%B8%89%E6%AE%B5440%E8%99%9F" target="_blank" rel="noopener">Google 地圖導航</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>本網頁由 Muse AI 製作</div>
+  <div><a href="https://www.bymyway.com/" target="_blank" rel="noopener">出品人 大樹教練</a></div>
+  <div><a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">友善連結 榮樹下</a></div>
+  <div><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></div>
+</footer>
+
+<nav class="dots" aria-label="段落導覽">
+  <a href="#top-sec" aria-label="開場"></a>
+  <a href="#numbers" aria-label="重點數字"></a>
+  <a href="#about" aria-label="認識峯志"></a>
+  <a href="#services" aria-label="專長服務"></a>
+  <a href="#cars" aria-label="精選車源"></a>
+  <a href="#trust" aria-label="BNI 與信任"></a>
+  <a href="#contact" aria-label="聯絡峯志"></a>
+</nav>
+<button id="top" type="button">回到頂端</button>
+
+<script>
+// 淡入 + 錨點直達安全顯示
+var io = new IntersectionObserver(function(es){
+  es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+},{threshold:.12});
+document.querySelectorAll('.rise').forEach(function(el){ io.observe(el); });
+function revealInView(){
+  document.querySelectorAll('.rise:not(.show)').forEach(function(el){
+    var r = el.getBoundingClientRect();
+    if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('show'); }
+  });
+}
+revealInView();
+window.addEventListener('load', function(){ setTimeout(revealInView, 400); });
+window.addEventListener('hashchange', function(){ setTimeout(revealInView, 650); setTimeout(revealInView, 1300); });
+
+// 數字跳動（HTML 預設已是最終數字）
+var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduced){
+  var cio = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting) return;
+      cio.unobserve(e.target);
+      var end = parseInt(e.target.getAttribute('data-count'), 10);
+      var t0 = null;
+      function step(ts){
+        if(!t0) t0 = ts;
+        var p = Math.min((ts - t0) / 450, 1);
+        e.target.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  },{threshold:.4});
+  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+}
+
+// 導覽圓點目前段落 + 回到頂端
+var dots = document.querySelectorAll('.dots a');
+var secs = ['top-sec','numbers','about','services','cars','trust','contact'].map(function(id){ return document.getElementById(id); });
+var topBtn = document.getElementById('top');
+function onScroll(){
+  var y = window.scrollY + window.innerHeight * 0.4, cur = 0;
+  secs.forEach(function(s, i){ if(s && s.offsetTop <= y) cur = i; });
+  dots.forEach(function(d, i){ d.classList.toggle('active', i === cur); });
+  topBtn.classList.toggle('show', window.scrollY > 700);
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+topBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduced ? 'auto' : 'smooth'}); });
+</script>
+</body>
+</html>
